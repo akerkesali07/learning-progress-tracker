@@ -1,0 +1,55 @@
+/* Жалпы reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* Контейнер шектеу */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Қарапайым адаптивтік тор */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Кестелер мобильде көлденең айналсын */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Батырмалар */
+button {
+  cursor: pointer;
+}
+
+/* 📱 Жалпы mobile breakpoint */
+@media (max-width: 768px) {
+  .container {
+    padding: 0.5rem;
+  }
+
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  input, button {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}
